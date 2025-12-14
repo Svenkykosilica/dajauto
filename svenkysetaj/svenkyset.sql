@@ -1,0 +1,2 @@
+ALTER TABLE owned_vehicles
+ADD COLUMN stored TINYINT(1) NOT NULL DEFAULT 1;
